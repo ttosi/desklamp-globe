@@ -1,0 +1,7 @@
+{
+  "name": "desklamp-globe",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
