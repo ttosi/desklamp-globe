@@ -11,7 +11,7 @@ constexpr uint8_t WIDTH = 10;  // columns around circumference
 constexpr uint8_t HEIGHT = 13; // LEDs vertically
 constexpr uint16_t NUM_LEDS = WIDTH * HEIGHT;
 
-constexpr uint8_t BRIGHTNESS = 128;
+constexpr uint8_t BRIGHTNESS = 200;
 
 constexpr uint16_t FRAME_TIME_MS = 20; // ~50 FPS
 constexpr uint32_t EFFECT_TIME_MS = 15000;
